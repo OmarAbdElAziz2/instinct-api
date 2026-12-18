@@ -65,8 +65,8 @@ function models(conn) {
         title: { type: Localized, required: true },
         summary: { type: Localized, default: () => ({}) },
         level: { type: Localized, default: () => ({}) },
-        instructor: { type: String, default: '', trim: true },
-        instructorName: { type: Localized, default: () => ({}) },
+        discipline: { type: Localized, default: () => ({}) },
+        alt: { type: Localized, default: () => ({}) },
         price: { type: Number, required: true, min: 0 },
         oldPrice: { type: Number, default: 0, min: 0 },
         lessonsCount: { type: Number, default: 0, min: 0 },
@@ -404,13 +404,12 @@ const SEED_COURSES = [
       "ar": "مبتدئة",
       "en": "Beginner"
     },
-    "price": 1200,
-    "oldPrice": 1500,
-    "instructor": "nour",
-    "instructorName": {
-      "ar": "نور عبد الرحمن",
-      "en": "Nour Abdelrahman"
+    "discipline": {
+      "ar": "تصوير البورتريه",
+      "en": "Portrait photography"
     },
+    "price": 1200,
+    "oldPrice": 0,
     "lessonsCount": 13,
     "minutes": 252,
     "modules": [
@@ -433,28 +432,32 @@ const SEED_COURSES = [
               "ar": "الفتحة وعمق الميدان",
               "en": "Aperture and depth of field"
             },
-            "mins": 21
+            "mins": 21,
+            "free": false
           },
           {
             "title": {
               "ar": "سرعة الغالق والحركة",
               "en": "Shutter speed and movement"
             },
-            "mins": 18
+            "mins": 18,
+            "free": false
           },
           {
             "title": {
               "ar": "الحساسية والضجيج",
               "en": "ISO and noise"
             },
-            "mins": 15
+            "mins": 15,
+            "free": false
           },
           {
             "title": {
               "ar": "مثلث التعريض بالتطبيق",
               "en": "The exposure triangle, in practice"
             },
-            "mins": 26
+            "mins": 26,
+            "free": false
           }
         ]
       },
@@ -469,28 +472,32 @@ const SEED_COURSES = [
               "ar": "أنواع العدسات ومتى تستخدمينها",
               "en": "Lens types and when to use each"
             },
-            "mins": 19
+            "mins": 19,
+            "free": false
           },
           {
             "title": {
               "ar": "قاعدة الأثلاث وخطوط التوجيه",
               "en": "Thirds and leading lines"
             },
-            "mins": 16
+            "mins": 16,
+            "free": false
           },
           {
             "title": {
               "ar": "الإطار والمساحة السلبية",
               "en": "Framing and negative space"
             },
-            "mins": 14
+            "mins": 14,
+            "free": false
           },
           {
             "title": {
               "ar": "سبعة أخطاء تكوين شائعة",
               "en": "Seven composition mistakes"
             },
-            "mins": 15
+            "mins": 15,
+            "free": false
           }
         ]
       },
@@ -505,28 +512,32 @@ const SEED_COURSES = [
               "ar": "الضوء الطبيعي داخل البيت",
               "en": "Natural light indoors"
             },
-            "mins": 22
+            "mins": 22,
+            "free": false
           },
           {
             "title": {
               "ar": "الساعة الذهبية والضوء الصلب",
               "en": "Golden hour and hard light"
             },
-            "mins": 18
+            "mins": 18,
+            "free": false
           },
           {
             "title": {
               "ar": "تعديل سريع في Lightroom",
               "en": "A fast edit in Lightroom"
             },
-            "mins": 24
+            "mins": 24,
+            "free": false
           },
           {
             "title": {
               "ar": "مشروع: خمس صور بفكرة واحدة",
               "en": "Project: five photographs, one idea"
             },
-            "mins": 30
+            "mins": 30,
+            "free": false
           }
         ]
       }
@@ -545,10 +556,14 @@ const SEED_COURSES = [
         "Do your own basic edits in Lightroom"
       ]
     },
-    "art": "art-1",
+    "art": "basics",
+    "alt": {
+      "ar": "مصوّرة تحمل كاميرا بين يديها في ضوء النهار",
+      "en": "A woman holding a camera in daylight"
+    },
     "tag": {
-      "ar": "الأكثر اشتراكًا",
-      "en": "Most popular"
+      "ar": "الأساس لكل دورة",
+      "en": "The base for every course"
     },
     "featured": true
   },
@@ -566,13 +581,12 @@ const SEED_COURSES = [
       "ar": "متوسطة",
       "en": "Intermediate"
     },
-    "price": 1800,
-    "oldPrice": 2200,
-    "instructor": "salma",
-    "instructorName": {
-      "ar": "سلمى فتحي",
-      "en": "Salma Fathy"
+    "discipline": {
+      "ar": "تصوير المنتجات والأطعمة",
+      "en": "Product and food photography"
     },
+    "price": 1800,
+    "oldPrice": 0,
     "lessonsCount": 10,
     "minutes": 190,
     "modules": [
@@ -595,14 +609,16 @@ const SEED_COURSES = [
               "ar": "تجهيز المنتج وتنظيفه",
               "en": "Preparing and cleaning the product"
             },
-            "mins": 12
+            "mins": 12,
+            "free": false
           },
           {
             "title": {
               "ar": "ركن تصوير في متر مربع",
               "en": "A shooting corner in one square metre"
             },
-            "mins": 20
+            "mins": 20,
+            "free": false
           }
         ]
       },
@@ -617,28 +633,32 @@ const SEED_COURSES = [
               "ar": "إضاءة ناعمة بقطعتين",
               "en": "Soft light with two lights"
             },
-            "mins": 24
+            "mins": 24,
+            "free": false
           },
           {
             "title": {
               "ar": "عزل الخلفية الأبيض",
               "en": "Clean white background"
             },
-            "mins": 18
+            "mins": 18,
+            "free": false
           },
           {
             "title": {
               "ar": "الزجاج والسطوح اللامعة",
               "en": "Glass and glossy surfaces"
             },
-            "mins": 22
+            "mins": 22,
+            "free": false
           },
           {
             "title": {
               "ar": "الظل الذي يبيع",
               "en": "The shadow that sells"
             },
-            "mins": 16
+            "mins": 16,
+            "free": false
           }
         ]
       },
@@ -653,21 +673,24 @@ const SEED_COURSES = [
               "ar": "تصحيح اللون في Lightroom",
               "en": "Colour correction in Lightroom"
             },
-            "mins": 21
+            "mins": 21,
+            "free": false
           },
           {
             "title": {
               "ar": "القص والمقاسات للمتاجر",
               "en": "Cropping and sizes for shops"
             },
-            "mins": 14
+            "mins": 14,
+            "free": false
           },
           {
             "title": {
               "ar": "مشروع: ثلاثة منتجات بثلاث حالات",
               "en": "Project: three products, three states"
             },
-            "mins": 28
+            "mins": 28,
+            "free": false
           }
         ]
       }
@@ -686,7 +709,11 @@ const SEED_COURSES = [
         "Deliver files in shop-ready sizes"
       ]
     },
-    "art": "art-2",
+    "art": "products",
+    "alt": {
+      "ar": "زجاجات مستحضرات تجميل داكنة على سطح رخامي فاتح",
+      "en": "Dark cosmetic bottles on a pale marble surface"
+    },
     "tag": {
       "ar": "لأصحاب المتاجر",
       "en": "For shop owners"
@@ -707,13 +734,12 @@ const SEED_COURSES = [
       "ar": "كل المستويات",
       "en": "All levels"
     },
+    "discipline": {
+      "ar": "التصوير بالهاتف",
+      "en": "Phone photography"
+    },
     "price": 750,
     "oldPrice": 0,
-    "instructor": "meriam",
-    "instructorName": {
-      "ar": "مريم الشاذلي",
-      "en": "Meriam El-Shazly"
-    },
     "lessonsCount": 9,
     "minutes": 138,
     "modules": [
@@ -736,14 +762,16 @@ const SEED_COURSES = [
               "ar": "الإعدادات اليدوية في الهاتف",
               "en": "Manual settings on a phone"
             },
-            "mins": 18
+            "mins": 18,
+            "free": false
           },
           {
             "title": {
               "ar": "تنظيف العدسة والثبات",
               "en": "A clean lens, a steady hand"
             },
-            "mins": 8
+            "mins": 8,
+            "free": false
           }
         ]
       },
@@ -758,21 +786,24 @@ const SEED_COURSES = [
               "ar": "الضوء من النافذة",
               "en": "Window light"
             },
-            "mins": 16
+            "mins": 16,
+            "free": false
           },
           {
             "title": {
               "ar": "الظل والصورة الواحدة",
               "en": "Shadow, and the single frame"
             },
-            "mins": 14
+            "mins": 14,
+            "free": false
           },
           {
             "title": {
               "ar": "التكوين السريع في الشارع",
               "en": "Fast composition on the street"
             },
-            "mins": 15
+            "mins": 15,
+            "free": false
           }
         ]
       },
@@ -787,21 +818,24 @@ const SEED_COURSES = [
               "ar": "تطبيقات التعديل المجانية",
               "en": "Free editing apps"
             },
-            "mins": 17
+            "mins": 17,
+            "free": false
           },
           {
             "title": {
               "ar": "ألوان متناسقة لكل حساب",
               "en": "One palette across an account"
             },
-            "mins": 13
+            "mins": 13,
+            "free": false
           },
           {
             "title": {
               "ar": "مشروع: أسبوع بصور الهاتف",
               "en": "Project: one week, phone only"
             },
-            "mins": 25
+            "mins": 25,
+            "free": false
           }
         ]
       }
@@ -820,7 +854,11 @@ const SEED_COURSES = [
         "Edit on the phone with colours that hold together"
       ]
     },
-    "art": "art-3",
+    "art": "phone",
+    "alt": {
+      "ar": "امرأة تصوّر بهاتفها بين الأشجار",
+      "en": "A woman photographing with her phone among trees"
+    },
     "tag": {
       "ar": "ابدئي من هنا",
       "en": "Start here"
@@ -841,13 +879,12 @@ const SEED_COURSES = [
       "ar": "متوسطة",
       "en": "Intermediate"
     },
+    "discipline": {
+      "ar": "تصوير البورتريه",
+      "en": "Portrait photography"
+    },
     "price": 2100,
     "oldPrice": 0,
-    "instructor": "nour",
-    "instructorName": {
-      "ar": "نور عبد الرحمن",
-      "en": "Nour Abdelrahman"
-    },
     "lessonsCount": 9,
     "minutes": 183,
     "modules": [
@@ -870,14 +907,16 @@ const SEED_COURSES = [
               "ar": "الضوء الناعم والصلب",
               "en": "Soft light and hard light"
             },
-            "mins": 18
+            "mins": 18,
+            "free": false
           },
           {
             "title": {
               "ar": "العاكس في البورتريه",
               "en": "The reflector in portraiture"
             },
-            "mins": 15
+            "mins": 15,
+            "free": false
           }
         ]
       },
@@ -892,21 +931,24 @@ const SEED_COURSES = [
               "ar": "كيف تهدّئين من أمامك",
               "en": "Calming the person in front of you"
             },
-            "mins": 20
+            "mins": 20,
+            "free": false
           },
           {
             "title": {
               "ar": "الوضعيات التي تعمل دائمًا",
               "en": "Poses that always work"
             },
-            "mins": 17
+            "mins": 17,
+            "free": false
           },
           {
             "title": {
               "ar": "العدسة والبعد المناسب",
               "en": "The right lens and distance"
             },
-            "mins": 16
+            "mins": 16,
+            "free": false
           }
         ]
       },
@@ -921,21 +963,24 @@ const SEED_COURSES = [
               "ar": "لون البشرة الطبيعي",
               "en": "Natural skin colour"
             },
-            "mins": 24
+            "mins": 24,
+            "free": false
           },
           {
             "title": {
               "ar": "التعديل الذي لا يُلاحظ",
               "en": "Retouching nobody notices"
             },
-            "mins": 19
+            "mins": 19,
+            "free": false
           },
           {
             "title": {
               "ar": "مشروع: ثلاث جلسات قصيرة",
               "en": "Project: three short sessions"
             },
-            "mins": 32
+            "mins": 32,
+            "free": false
           }
         ]
       }
@@ -954,10 +999,14 @@ const SEED_COURSES = [
         "Retouch skin without losing it"
       ]
     },
-    "art": "art-4",
+    "art": "portrait",
+    "alt": {
+      "ar": "بورتريه لامرأة بضوء النافذة الناعم",
+      "en": "A portrait of a woman in soft window light"
+    },
     "tag": {
-      "ar": "الأكثر طلبًا",
-      "en": "Most requested"
+      "ar": "بورتريه طبيعي",
+      "en": "Natural portraits"
     },
     "featured": false
   },
@@ -975,13 +1024,12 @@ const SEED_COURSES = [
       "ar": "متوسطة",
       "en": "Intermediate"
     },
-    "price": 1600,
-    "oldPrice": 1900,
-    "instructor": "salma",
-    "instructorName": {
-      "ar": "سلمى فتحي",
-      "en": "Salma Fathy"
+    "discipline": {
+      "ar": "تصوير المنتجات والأطعمة",
+      "en": "Product and food photography"
     },
+    "price": 1600,
+    "oldPrice": 0,
     "lessonsCount": 9,
     "minutes": 158,
     "modules": [
@@ -1004,14 +1052,16 @@ const SEED_COURSES = [
               "ar": "الأقمشة والأدوات",
               "en": "Cloth and props"
             },
-            "mins": 14
+            "mins": 14,
+            "free": false
           },
           {
             "title": {
               "ar": "التنسيق الذي لا يبدو مرتّبًا زيادة",
               "en": "Styling that does not look arranged"
             },
-            "mins": 18
+            "mins": 18,
+            "free": false
           }
         ]
       },
@@ -1026,21 +1076,24 @@ const SEED_COURSES = [
               "ar": "الضوء الجانبي من النافذة",
               "en": "Side light from a window"
             },
-            "mins": 20
+            "mins": 20,
+            "free": false
           },
           {
             "title": {
               "ar": "العاكس الأسود والظل",
               "en": "The black card and shadow"
             },
-            "mins": 15
+            "mins": 15,
+            "free": false
           },
           {
             "title": {
               "ar": "تصوير الحركة والبخار",
               "en": "Movement and steam"
             },
-            "mins": 17
+            "mins": 17,
+            "free": false
           }
         ]
       },
@@ -1055,21 +1108,24 @@ const SEED_COURSES = [
               "ar": "توازن الأبيض في الطعام",
               "en": "White balance for food"
             },
-            "mins": 18
+            "mins": 18,
+            "free": false
           },
           {
             "title": {
               "ar": "لون دافئ بلا مبالغة",
               "en": "Warm colour without exaggeration"
             },
-            "mins": 14
+            "mins": 14,
+            "free": false
           },
           {
             "title": {
               "ar": "مشروع: قائمة مصغّرة",
               "en": "Project: a small menu"
             },
-            "mins": 26
+            "mins": 26,
+            "free": false
           }
         ]
       }
@@ -1088,7 +1144,11 @@ const SEED_COURSES = [
         "A warm edit that still looks real"
       ]
     },
-    "art": "art-5",
+    "art": "food",
+    "alt": {
+      "ar": "مائدة فطور مصوّرة من أعلى بأطباق وأكواب",
+      "en": "A brunch table photographed from above"
+    },
     "tag": {
       "ar": "للمطاعم والحلويات",
       "en": "For cafés and bakers"
@@ -1109,13 +1169,12 @@ const SEED_COURSES = [
       "ar": "متقدمة",
       "en": "Advanced"
     },
+    "discipline": {
+      "ar": "إضاءة الاستوديو",
+      "en": "Studio lighting"
+    },
     "price": 2400,
     "oldPrice": 0,
-    "instructor": "heba",
-    "instructorName": {
-      "ar": "هبة منصور",
-      "en": "Heba Mansour"
-    },
     "lessonsCount": 9,
     "minutes": 206,
     "modules": [
@@ -1138,14 +1197,16 @@ const SEED_COURSES = [
               "ar": "المشغّل والسرعة المتزامنة",
               "en": "Triggers and sync speed"
             },
-            "mins": 18
+            "mins": 18,
+            "free": false
           },
           {
             "title": {
               "ar": "الفلاش في الهواء الطلق",
               "en": "Flash outdoors"
             },
-            "mins": 22
+            "mins": 22,
+            "free": false
           }
         ]
       },
@@ -1160,21 +1221,24 @@ const SEED_COURSES = [
               "ar": "إضاءة بقطعتين",
               "en": "Two-light setups"
             },
-            "mins": 26
+            "mins": 26,
+            "free": false
           },
           {
             "title": {
               "ar": "إضاءة بثلاث قطع",
               "en": "Three-light setups"
             },
-            "mins": 28
+            "mins": 28,
+            "free": false
           },
           {
             "title": {
               "ar": "الخلفية واللون",
               "en": "Background and colour"
             },
-            "mins": 20
+            "mins": 20,
+            "free": false
           }
         ]
       },
@@ -1189,21 +1253,24 @@ const SEED_COURSES = [
               "ar": "تخطيط الجلسة",
               "en": "Planning a session"
             },
-            "mins": 16
+            "mins": 16,
+            "free": false
           },
           {
             "title": {
               "ar": "التعامل مع العميل",
               "en": "Working with the client"
             },
-            "mins": 18
+            "mins": 18,
+            "free": false
           },
           {
             "title": {
               "ar": "مشروع: سلسلة منتجات كاملة",
               "en": "Project: a full product series"
             },
-            "mins": 34
+            "mins": 34,
+            "free": false
           }
         ]
       }
@@ -1222,7 +1289,11 @@ const SEED_COURSES = [
         "Consistent studio backgrounds and colour"
       ]
     },
-    "art": "art-6",
+    "art": "studio",
+    "alt": {
+      "ar": "ركن استوديو بإضاءة صوفت بوكس",
+      "en": "A studio corner with softbox lighting"
+    },
     "tag": {
       "ar": "متقدم",
       "en": "Advanced"
@@ -1235,7 +1306,11 @@ async function seed(models) {
   const { Course } = models;
   await Promise.all(SEED_COURSES.map((course, index) => Course.findOneAndUpdate(
     { slug: course.slug },
-    { $set: Object.assign({}, course, { order: index, published: true }) },
+    {
+      $set: Object.assign({}, course, { order: index, published: true }),
+      // the old seed carried a person's name on every course; a re-seed must remove it, not just stop writing it
+      $unset: { instructor: '', instructorName: '' }
+    },
     { upsert: true, new: true, setDefaultsOnInsert: true }
   )));
   return { courses: SEED_COURSES.length };
