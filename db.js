@@ -75,9 +75,20 @@ async function ping(app) {
   }
 }
 
+async function ensureConnected(app, budgetMs = 9000) {
+  const conn = connect(app);
+  if (conn.readyState === 1) return conn;
+  const attempt = conn.asPromise().catch(() => null);
+  await Promise.race([attempt, new Promise((resolve) => setTimeout(resolve, budgetMs))]);
+  return conn;
+}
+
 async function status() {
   const apps = {};
   let ready = true;
+  // Serverless cold starts have no background connection warmup, so probe by
+  // actively establishing every connection before reporting.
+  await Promise.allSettled(APPS.map((app) => ensureConnected(app)));
   await Promise.all(
     APPS.map(async (app) => {
       const conn = connections[app];
