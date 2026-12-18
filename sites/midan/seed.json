@@ -1,0 +1,646 @@
+{
+ "journeys": [
+  {
+   "slug": "first-numbers",
+   "subject": "math",
+   "ages": [
+    6,
+    8
+   ],
+   "games": 12,
+   "minutes": 110,
+   "accent": "blue",
+   "title": "رحلة الأرقام الأولى",
+   "summary": "من العدّ إلى الجمع والطرح داخل العشرين، بخطوات قصيرة وواضحة.",
+   "titleEn": "First Numbers",
+   "summaryEn": "From counting to adding and subtracting within 20, in short clear steps.",
+   "stages": [
+    {
+     "ar": "العدّ والتعرف",
+     "en": "Counting & recognition"
+    },
+    {
+     "ar": "الجمع داخل 10",
+     "en": "Adding within 10"
+    },
+    {
+     "ar": "الطرح داخل 20",
+     "en": "Subtracting within 20"
+    }
+   ]
+  },
+  {
+   "slug": "world-of-fractions",
+   "subject": "math",
+   "ages": [
+    8,
+    10
+   ],
+   "games": 10,
+   "minutes": 95,
+   "accent": "blue",
+   "title": "عالم الكسور",
+   "summary": "الكسور من الحلوى إلى خط الأعداد، ثم المقارنة والجمع.",
+   "titleEn": "World of Fractions",
+   "summaryEn": "Fractions from cake to the number line, then comparing and adding.",
+   "stages": [
+    {
+     "ar": "معنى الكسر",
+     "en": "What a fraction means"
+    },
+    {
+     "ar": "المقارنة",
+     "en": "Comparing"
+    },
+    {
+     "ar": "الجمع البسيط",
+     "en": "Simple addition"
+    }
+   ]
+  },
+  {
+   "slug": "little-lab",
+   "subject": "science",
+   "ages": [
+    6,
+    8
+   ],
+   "games": 9,
+   "minutes": 80,
+   "accent": "green",
+   "title": "مختبر صغير",
+   "summary": "حواسّ ومادة وحرارة: أول تجارب الطفل داخل المتصفح.",
+   "titleEn": "Little Lab",
+   "summaryEn": "Senses, matter and heat: a child’s first experiments in the browser.",
+   "stages": [
+    {
+     "ar": "الحواس",
+     "en": "The senses"
+    },
+    {
+     "ar": "المادة وحالاتها",
+     "en": "Matter and its states"
+    },
+    {
+     "ar": "الحرارة والتبريد",
+     "en": "Heat and cooling"
+    }
+   ]
+  },
+  {
+   "slug": "water-and-weather",
+   "subject": "science",
+   "ages": [
+    8,
+    10
+   ],
+   "games": 11,
+   "minutes": 100,
+   "accent": "green",
+   "title": "الماء والطقس",
+   "summary": "دورة الماء والمناخ، مع تجارب توقّع قبل النتيجة.",
+   "titleEn": "Water & Weather",
+   "summaryEn": "The water cycle and climate, with predict-before-you-test experiments.",
+   "stages": [
+    {
+     "ar": "دورة الماء",
+     "en": "The water cycle"
+    },
+    {
+     "ar": "الطقس",
+     "en": "Weather"
+    },
+    {
+     "ar": "المناخ",
+     "en": "Climate"
+    }
+   ]
+  },
+  {
+   "slug": "my-first-letters",
+   "subject": "arabic",
+   "ages": [
+    6,
+    8
+   ],
+   "games": 14,
+   "minutes": 120,
+   "accent": "coral",
+   "title": "حروفي الأولى",
+   "summary": "أشكال الحروف وأصواتها، ثم أول كلمة يقرأها الطفل بنفسه.",
+   "titleEn": "My First Letters",
+   "summaryEn": "Letter shapes and sounds, then the first word a child reads alone.",
+   "stages": [
+    {
+     "ar": "أصوات الحروف",
+     "en": "Letter sounds"
+    },
+    {
+     "ar": "المقاطع",
+     "en": "Syllables"
+    },
+    {
+     "ar": "أول كلمة",
+     "en": "First word"
+    }
+   ]
+  },
+  {
+   "slug": "arabic-treasures",
+   "subject": "arabic",
+   "ages": [
+    8,
+    10
+   ],
+   "games": 12,
+   "minutes": 105,
+   "accent": "coral",
+   "title": "كنوز العربية",
+   "summary": "مفردات وتراكيب وفهم مقروء، عبر قصص قصيرة وألعاب.",
+   "titleEn": "Arabic Treasures",
+   "summaryEn": "Vocabulary, structures and reading comprehension through short stories and games.",
+   "stages": [
+    {
+     "ar": "المفردات",
+     "en": "Vocabulary"
+    },
+    {
+     "ar": "التراكيب",
+     "en": "Sentence structures"
+    },
+    {
+     "ar": "الفهم المقروء",
+     "en": "Reading comprehension"
+    }
+   ]
+  },
+  {
+   "slug": "english-steps",
+   "subject": "english",
+   "ages": [
+    8,
+    10
+   ],
+   "games": 10,
+   "minutes": 90,
+   "accent": "gold",
+   "title": "خطواتي في الإنجليزية",
+   "summary": "من الكلمة إلى الجملة، بسماع واضح وتكرار قصير.",
+   "titleEn": "My English Steps",
+   "summaryEn": "From word to sentence, with clear listening and short repetition.",
+   "stages": [
+    {
+     "ar": "الكلمات",
+     "en": "Words"
+    },
+    {
+     "ar": "الجملة",
+     "en": "The sentence"
+    },
+    {
+     "ar": "الحوار",
+     "en": "Dialogue"
+    }
+   ]
+  },
+  {
+   "slug": "coders-mind",
+   "subject": "logic",
+   "ages": [
+    10,
+    12
+   ],
+   "games": 11,
+   "minutes": 100,
+   "accent": "teal",
+   "title": "عقل المبرمج",
+   "summary": "تفكير منطقي وحلقات وشروط، بدون كتابة كود معقّد.",
+   "titleEn": "Coder’s Mind",
+   "summaryEn": "Logical thinking, loops and conditions, without heavy code.",
+   "stages": [
+    {
+     "ar": "الترتيب والمنطق",
+     "en": "Order and logic"
+    },
+    {
+     "ar": "الحلقات",
+     "en": "Loops"
+    },
+    {
+     "ar": "الشروط",
+     "en": "Conditions"
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "slug": "numbers-challenge",
+   "subject": "math",
+   "ages": [
+    6,
+    8
+   ],
+   "difficulty": "starter",
+   "icon": "numbers",
+   "plays": 12480,
+   "rating": 4.8,
+   "featured": true,
+   "title": "تحدي الأرقام",
+   "desc": "جمع وطرح سريع داخل العشرين، مع عدّاد وقت ونجوم.",
+   "titleEn": "Numbers Challenge",
+   "descEn": "Fast addition and subtraction within 20, with a timer and stars."
+  },
+  {
+   "slug": "addition-race",
+   "subject": "math",
+   "ages": [
+    6,
+    8
+   ],
+   "difficulty": "starter",
+   "icon": "race",
+   "plays": 8320,
+   "rating": 4.7,
+   "featured": false,
+   "title": "سباق الجمع",
+   "desc": "اجمع الأعداد قبل أن يسبقك الضفدع إلى خط النهاية.",
+   "titleEn": "Addition Race",
+   "descEn": "Add the numbers before the frog reaches the finish line."
+  },
+  {
+   "slug": "times-tables",
+   "subject": "math",
+   "ages": [
+    8,
+    10
+   ],
+   "difficulty": "middle",
+   "icon": "grid",
+   "plays": 15210,
+   "rating": 4.9,
+   "featured": true,
+   "title": "جدول الضرب",
+   "desc": "خرائط ضرب تفاعلية تكشف النمط قبل أن تحفظه.",
+   "titleEn": "Times Tables",
+   "descEn": "Interactive multiplication maps that reveal the pattern before you memorise it."
+  },
+  {
+   "slug": "candy-fractions",
+   "subject": "math",
+   "ages": [
+    8,
+    10
+   ],
+   "difficulty": "middle",
+   "icon": "fraction",
+   "plays": 6410,
+   "rating": 4.6,
+   "featured": false,
+   "title": "كسور الحلوى",
+   "desc": "اقسم الكعكة وسمِّ الجزء بالكسر الصحيح.",
+   "titleEn": "Candy Fractions",
+   "descEn": "Slice the cake and name each piece with the right fraction."
+  },
+  {
+   "slug": "number-market",
+   "subject": "math",
+   "ages": [
+    6,
+    8
+   ],
+   "difficulty": "starter",
+   "icon": "market",
+   "plays": 5120,
+   "rating": 4.5,
+   "featured": false,
+   "title": "سوق الأرقام",
+   "desc": "اشترِ بالفكة واحسب الباقي في سوق مصغّر.",
+   "titleEn": "Number Market",
+   "descEn": "Buy with coins and work out the change in a tiny market."
+  },
+  {
+   "slug": "colour-lab",
+   "subject": "science",
+   "ages": [
+    6,
+    8
+   ],
+   "difficulty": "starter",
+   "icon": "lab",
+   "plays": 9810,
+   "rating": 4.7,
+   "featured": true,
+   "title": "مختبر الألوان",
+   "desc": "امزج الألوان وتوقّع الناتج قبل أن تراه.",
+   "titleEn": "Colour Lab",
+   "descEn": "Mix colours and predict the result before you see it."
+  },
+  {
+   "slug": "water-cycle",
+   "subject": "science",
+   "ages": [
+    8,
+    10
+   ],
+   "difficulty": "middle",
+   "icon": "water",
+   "plays": 7320,
+   "rating": 4.8,
+   "featured": false,
+   "title": "دورة الماء",
+   "desc": "اتبع قطرة من البحر إلى السحابة ثم إلى المطر.",
+   "titleEn": "Water Cycle",
+   "descEn": "Follow a droplet from the sea to the cloud and back down as rain."
+  },
+  {
+   "slug": "planets",
+   "subject": "science",
+   "ages": [
+    8,
+    10
+   ],
+   "difficulty": "middle",
+   "icon": "planet",
+   "plays": 11040,
+   "rating": 4.9,
+   "featured": true,
+   "title": "الكواكب الثمانية",
+   "desc": "رتّب الكواكب وتعرّف على كل واحد منها.",
+   "titleEn": "Eight Planets",
+   "descEn": "Order the planets and meet each one in turn."
+  },
+  {
+   "slug": "body-explorer",
+   "subject": "science",
+   "ages": [
+    10,
+    12
+   ],
+   "difficulty": "advanced",
+   "icon": "body",
+   "plays": 4480,
+   "rating": 4.6,
+   "featured": false,
+   "title": "جسم الإنسان",
+   "desc": "اكتشف الأجهزة والأعضاء ووظيفة كل منها.",
+   "titleEn": "Body Explorer",
+   "descEn": "Explore the body systems and what each organ does."
+  },
+  {
+   "slug": "letters-syllables",
+   "subject": "arabic",
+   "ages": [
+    6,
+    8
+   ],
+   "difficulty": "starter",
+   "icon": "letters",
+   "plays": 13620,
+   "rating": 4.8,
+   "featured": true,
+   "title": "حروف ومقاطع",
+   "desc": "ركّب الحروف لتكوين كلمة مسموعة، بمقاطع واضحة.",
+   "titleEn": "Letters & Syllables",
+   "descEn": "Build a spoken word from its letters and clear syllables."
+  },
+  {
+   "slug": "vocabulary-treasure",
+   "subject": "arabic",
+   "ages": [
+    8,
+    10
+   ],
+   "difficulty": "middle",
+   "icon": "treasure",
+   "plays": 8940,
+   "rating": 4.7,
+   "featured": false,
+   "title": "كنز المفردات",
+   "desc": "اختر المعنى الصحيح واجمع صناديق الكنز.",
+   "titleEn": "Vocabulary Treasure",
+   "descEn": "Pick the right meaning and collect the treasure chests."
+  },
+  {
+   "slug": "grammar-sprint",
+   "subject": "arabic",
+   "ages": [
+    10,
+    12
+   ],
+   "difficulty": "advanced",
+   "icon": "grammar",
+   "plays": 3960,
+   "rating": 4.5,
+   "featured": false,
+   "title": "إعراب سريع",
+   "desc": "حدّد موقع الكلمة في الجملة في ثوانٍ.",
+   "titleEn": "Grammar Sprint",
+   "descEn": "Name the grammatical role of a word in seconds."
+  },
+  {
+   "slug": "fill-the-gap",
+   "subject": "arabic",
+   "ages": [
+    8,
+    10
+   ],
+   "difficulty": "middle",
+   "icon": "gap",
+   "plays": 6250,
+   "rating": 4.6,
+   "featured": false,
+   "title": "املأ الفراغ",
+   "desc": "جمل قصيرة تنقصها كلمة واحدة، والفهم هو المفتاح.",
+   "titleEn": "Fill the Gap",
+   "descEn": "Short sentences missing one word. Understanding is the key."
+  },
+  {
+   "slug": "first-100-words",
+   "subject": "english",
+   "ages": [
+    6,
+    8
+   ],
+   "difficulty": "starter",
+   "icon": "words",
+   "plays": 10120,
+   "rating": 4.7,
+   "featured": true,
+   "title": "أول 100 كلمة",
+   "desc": "صورة وصوت وكلمة: أول مئة كلمة إنجليزية.",
+   "titleEn": "First 100 Words",
+   "descEn": "Picture, sound and word: the first hundred English words."
+  },
+  {
+   "slug": "mini-spelling",
+   "subject": "english",
+   "ages": [
+    8,
+    10
+   ],
+   "difficulty": "middle",
+   "icon": "spell",
+   "plays": 7180,
+   "rating": 4.6,
+   "featured": false,
+   "title": "تهجئة مصغّرة",
+   "desc": "اسمع الكلمة واكتبها حرفًا حرفًا.",
+   "titleEn": "Mini Spelling Bee",
+   "descEn": "Hear the word and spell it letter by letter."
+  },
+  {
+   "slug": "everyday-phrases",
+   "subject": "english",
+   "ages": [
+    10,
+    12
+   ],
+   "difficulty": "advanced",
+   "icon": "chat",
+   "plays": 4210,
+   "rating": 4.5,
+   "featured": false,
+   "title": "عبارات يومية",
+   "desc": "تعبيرات تستخدمها في المدرسة والبيت والسوق.",
+   "titleEn": "Everyday Phrases",
+   "descEn": "Phrases for school, home and the shops."
+  },
+  {
+   "slug": "patterns",
+   "subject": "logic",
+   "ages": [
+    6,
+    8
+   ],
+   "difficulty": "starter",
+   "icon": "pattern",
+   "plays": 11230,
+   "rating": 4.8,
+   "featured": false,
+   "title": "أنماط ومتتابعات",
+   "desc": "أكمل النمط قبل أن يختفي الشكل التالي.",
+   "titleEn": "Patterns & Sequences",
+   "descEn": "Complete the pattern before the next shape disappears."
+  },
+  {
+   "slug": "robot-puzzle",
+   "subject": "logic",
+   "ages": [
+    8,
+    10
+   ],
+   "difficulty": "middle",
+   "icon": "robot",
+   "plays": 9640,
+   "rating": 4.8,
+   "featured": true,
+   "title": "لغز الروبوت",
+   "desc": "أعطِ الروبوت أوامر ليصل إلى الهدف.",
+   "titleEn": "Robot Puzzle",
+   "descEn": "Give the robot commands until it reaches the goal."
+  },
+  {
+   "slug": "code-basics",
+   "subject": "logic",
+   "ages": [
+    10,
+    12
+   ],
+   "difficulty": "advanced",
+   "icon": "code",
+   "plays": 5320,
+   "rating": 4.7,
+   "featured": false,
+   "title": "أساسيات البرمجة",
+   "desc": "حلقات وشروط، بمفهوم واحد في كل مستوى.",
+   "titleEn": "Code Basics",
+   "descEn": "Loops and conditions, one idea per level."
+  },
+  {
+   "slug": "memory-match",
+   "subject": "logic",
+   "ages": [
+    6,
+    8
+   ],
+   "difficulty": "starter",
+   "icon": "memory",
+   "plays": 14870,
+   "rating": 4.9,
+   "featured": true,
+   "title": "طابق الذاكرة",
+   "desc": "اقلب البطاقات وطابق كل عملية بنتيجتها.",
+   "titleEn": "Memory Match",
+   "descEn": "Flip the cards and match each sum with its answer."
+  },
+  {
+   "slug": "gulf-map",
+   "subject": "social",
+   "ages": [
+    8,
+    10
+   ],
+   "difficulty": "middle",
+   "icon": "map",
+   "plays": 6140,
+   "rating": 4.6,
+   "featured": false,
+   "title": "خريطة الخليج",
+   "desc": "ضع كل دولة في مكانها على الخريطة.",
+   "titleEn": "Gulf Map",
+   "descEn": "Place each country where it belongs on the map."
+  },
+  {
+   "slug": "timeline",
+   "subject": "social",
+   "ages": [
+    10,
+    12
+   ],
+   "difficulty": "advanced",
+   "icon": "timeline",
+   "plays": 3380,
+   "rating": 4.4,
+   "featured": false,
+   "title": "خط الزمن",
+   "desc": "رتّب الأحداث على خط زمني واحد.",
+   "titleEn": "Timeline",
+   "descEn": "Order the events on a single timeline."
+  },
+  {
+   "slug": "cities-capitals",
+   "subject": "social",
+   "ages": [
+    8,
+    10
+   ],
+   "difficulty": "middle",
+   "icon": "city",
+   "plays": 7260,
+   "rating": 4.5,
+   "featured": false,
+   "title": "مدن وعواصم",
+   "desc": "اربط كل مدينة بعاصمتها وبدولتها.",
+   "titleEn": "Cities & Capitals",
+   "descEn": "Link each city to its capital and its country."
+  },
+  {
+   "slug": "directions",
+   "subject": "social",
+   "ages": [
+    6,
+    8
+   ],
+   "difficulty": "starter",
+   "icon": "compass",
+   "plays": 5480,
+   "rating": 4.5,
+   "featured": false,
+   "title": "اتجاهات وخرائط",
+   "desc": "شمال وجنوب ويمين ويسار في مدينة صغيرة.",
+   "titleEn": "Directions & Maps",
+   "descEn": "North, south, left and right in a small town."
+  }
+ ]
+}

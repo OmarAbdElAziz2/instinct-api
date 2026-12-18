@@ -80,3 +80,29 @@ The seed is idempotent: it upserts the owner and demo users and replaces the sam
 ## Deploy procedure (free tier, no card)
 
 See `DEPLOY.md`.
+
+## Site APIs
+
+Seven site APIs are mounted beside the four app mounts, each on its own
+database (`dbName` = slug) and its own connection:
+
+| mount | database |
+| --- | --- |
+| `/api/bodrin` | bodrin |
+| `/api/masoura` | masoura |
+| `/api/khuta` | khuta |
+| `/api/kouzina` | kouzina |
+| `/api/luadhan` | luadhan |
+| `/api/midan` | midan |
+| `/api/huwiyya` | huwiyya |
+
+`sites.js` mounts them. Modules written against the global mongoose instance
+are loaded through a module shim that hands them a per-site facade, so
+`mongoose.model()` registers on that site's connection and two sites that both
+define `User` or `Product` cannot collide. `/health` reports each site's state.
+
+Seed one site database with:
+
+```bash
+MONGODB_URI=... node scripts/seed-site.js bodrin
+```

@@ -7,6 +7,7 @@ const cors = require('cors');
 const pkg = require('./package.json');
 const { APPS, connectAll, closeAll, status: mongoStatus } = require('./db');
 const buildRouter = require('./routes');
+const { mountSites, sitesStatus } = require('./sites');
 
 const PORT = Number(process.env.PORT || 10000);
 
@@ -59,6 +60,8 @@ app.get('/', (req, res) => {
 
 app.get('/health', async (req, res) => {
   const mongo = await mongoStatus();
+  const sites = await sitesStatus();
+  mongo.sites = sites;
   res.status(mongo.ready ? 200 : 503).json({
     status: mongo.ready ? 'ok' : 'degraded',
     service: 'instinct-api',
@@ -72,6 +75,8 @@ app.get('/health', async (req, res) => {
 for (const name of APPS) {
   app.use(`/api/${name}`, buildRouter(name));
 }
+
+mountSites(app);
 
 app.use((req, res) => {
   res.status(404).json({ error: 'not_found', path: req.path });
