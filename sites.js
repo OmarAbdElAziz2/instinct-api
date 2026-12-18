@@ -99,6 +99,23 @@ function mountSites(app) {
     try {
       const router = loadRouter(spec);
       if (typeof router !== 'function') throw new Error('module did not export an Express router');
+      const conn = connections[spec.slug];
+      // Serverless cold starts have no warm connection, and several site routers
+      // answer 503 when mongoose reports "not connected". Hold the request until
+      // this site's connection is up instead of failing it.
+      app.use(`/api/${spec.slug}`, async (req, res, next) => {
+        if (conn.readyState !== 1) {
+          try {
+            await Promise.race([
+              conn.asPromise(),
+              new Promise((resolve, reject) => setTimeout(() => reject(new Error('connect timeout')), 9000)),
+            ]);
+          } catch (err) {
+            console.error(`[site:${spec.slug}] connect before request failed: ${err.message}`);
+          }
+        }
+        next();
+      });
       app.use(`/api/${spec.slug}`, router);
       state[spec.slug] = { mounted: true, database: spec.slug };
       console.log(`[site:${spec.slug}] mounted at /api/${spec.slug}`);
